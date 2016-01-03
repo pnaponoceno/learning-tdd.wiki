@@ -19,7 +19,7 @@
   2.3.0
   ```
 
-Testar rspec *deve passar e estar tudo OK*
+- Testar rspec *deve passar e estar tudo OK*
   ```bash
   rspec
   ```
