@@ -1,5 +1,3 @@
-- Nova pasta
-
 - Criar `Gemfile` com o seguinte conteúdo
   ```Gemfile
   source 'https://rubygems.org'
