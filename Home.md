@@ -7,7 +7,7 @@
 
 - `bundle install`
 
-- rspec --init
+- `rspec --init`
 
 - Gerar arquivo especificando o gemset `.ruby-gemset` com 
   ```
